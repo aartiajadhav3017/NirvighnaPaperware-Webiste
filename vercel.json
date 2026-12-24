@@ -3,7 +3,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/(products|about|orders|contact|quote)/?",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
